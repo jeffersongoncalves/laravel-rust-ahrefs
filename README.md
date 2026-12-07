@@ -2,6 +2,10 @@
 
 # Laravel Rust Ahrefs
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ahrefs?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ahrefs/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ahrefs/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ahrefs/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-ahrefs?style=flat-square)](LICENSE.md)
+
 [Ahrefs API v3](https://docs.ahrefs.com/docs/api/reference/introduction) client for [Laravel for Rust](https://laravel.com/rust): Site Explorer (domain rating, backlinks, referring domains, organic keywords, top pages) and Keywords Explorer (overview, matching terms, SERP overview).
 
 Rust port of [jeffersongoncalves/laravel-ahrefs](https://github.com/jeffersongoncalves/laravel-ahrefs). The PHP package throws on a failed call; here it's an `Err`.
