@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-ahrefs](https://github.com/jeffersongon
 
 ```toml
 [dependencies]
-laravel-rust-ahrefs = "0.1"
+jeffersongoncalves-laravel-rust-ahrefs = "0.1"
 ```
 
 ```rust

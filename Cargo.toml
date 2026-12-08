@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-ahrefs"
+name = "jeffersongoncalves-laravel-rust-ahrefs"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Ahrefs API v3 client for Laravel for Rust: domain rating, backlin
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-ahrefs"
 keywords = ["laravel", "ahrefs", "seo", "backlinks", "api-client"]
+
+[lib]
+name = "laravel_rust_ahrefs"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
